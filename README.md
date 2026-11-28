@@ -23,9 +23,9 @@ drop-in companion to a face-recognition pipeline.
 
 Per frame the pipeline runs 13 analyzers in three layers:
 
-- **Pixel forensics** — MiniFASNet, screen flicker, device boundary, screen replay.
-- **Behavioural signals** — micro-tremor, landmark variance, blink (EAR), temporal, rPPG.
-- **Environment** — background grid, AR filter, texture, moire.
+- **Pixel forensics** - MiniFASNet, screen flicker, device boundary, screen replay.
+- **Behavioural signals** - micro-tremor, landmark variance, blink (EAR), temporal, rPPG.
+- **Environment** - background grid, AR filter, texture, moire.
 
 Scores route into a multi-class fuser that produces probabilities for seven categories:
 real, static image, video replay, 3D mask, heavy makeup, AR filter, and deepfake
@@ -149,4 +149,4 @@ document (see `paper/README.md`). Open work is tracked in
 
 ## License
 
-MIT — see [`LICENSE`](LICENSE).
+MIT - see [`LICENSE`](LICENSE).
